@@ -6,7 +6,7 @@ import numpy as np
 
 st.title('Hiihtoreissu')
 
-df = pd.read_csv('./Data/GPS_data.csv')
+df = pd.read_csv('https://raw.githubusercontent.com/ilpovirt/Soveltava_matematiikka_ja_fysiikka_ohjelmoinnissa_2026/refs/heads/main/Data/GPS_data.csv')
 
 #Rajoitetaan epätarkka data pois
 df = df[df['Horizontal Accuracy (m)'] < 6].reset_index(drop = True)
